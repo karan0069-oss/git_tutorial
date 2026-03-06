@@ -1,6 +1,2 @@
-hey this is read me 
-the best habbit is:
-eat
-sleep
-code repeat
-
+# hey this file will tell about my project
+this projrct is very good
